@@ -76,12 +76,8 @@ open index.html        # or: npx serve .
 
 ## 9. Pre-launch QA (run before the first client or going public)
 
-**Legal and employer**
-- [ ] Employment contract reviewed: outside work, non-compete, non-solicit, confidentiality, IP assignment
-- [ ] No content that identifies the current employer or uses its confidential results
-- [ ] "Who we work with" excludes any market the contract restricts (e.g. tax & accounting)
-- [ ] Case study figures cleared, or rewritten as percentages and outcomes
-- [ ] Old repo history cleaned if it contains anything not meant to be public
+**Legal**
+- [ ] Legal checks done (the checklist is kept in the private repo)
 
 **Content**
 - [ ] Founder name, title, photo and LinkedIn are final
