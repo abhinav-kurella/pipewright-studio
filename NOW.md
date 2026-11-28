@@ -8,7 +8,8 @@ Newest entry on top. Each entry: date, assistant, what is done, next step, branc
 
 - **Done:** takeover rule in `AGENTS.md` now lists all five repos (added wolfstreet-telugu).
 - **Branch:** `claude/five-repo-takeover-rule`. Pull request: not opened yet, waiting for Abhinav.
-- **Next step:** Abhinav merges it (no site change; only `AGENTS.md` and this file).
+- **Also:** legal pre-launch checks moved out of this public repo to the private repo (Abhinav, 29 Nov).
+- **Next step:** Abhinav merges it (no site change; only `AGENTS.md`, `HANDOFF.md` and this file).
 
 ## 2026-11-11, Claude
 
