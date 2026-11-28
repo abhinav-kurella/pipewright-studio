@@ -9,7 +9,7 @@ Pricing, sales scripts, prospects and client work live in the **private** repo `
 
 A short message such as "hit my limit on the other one, continue from here", "limit hit, pick up" or "continue from Claude" (or ChatGPT) means: take over now. Do not ask him for context or a longer prompt.
 
-1. Read the status file on `main` in all four repos: `NOW.md` in abhinav-ai-ops-lab, pipewright-internal and pipewright-studio, and `Working-plan.md` (newest section) in nestarrival-uk. Also check open pull requests and the Google Drive folder "Assistant Handoff". Claude: attach any repo the session does not have yet.
+1. Read the status file on `main` in all five repos: `NOW.md` in abhinav-ai-ops-lab, pipewright-internal, pipewright-studio and wolfstreet-telugu, and `Working-plan.md` (newest section) in nestarrival-uk. Also check open pull requests and the Google Drive folder "Assistant Handoff". Claude: attach any repo the session does not have yet.
 2. The newest dated entry across them is the work in flight. Reply in 5 lines or fewer: what was done, what is in flight, what you must not repeat (for example scheduled sends), and the next step.
 3. Start the next step straight away, unless it needs his approval.
 
